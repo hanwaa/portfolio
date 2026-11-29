@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build output (Vercel builds it again from source)
+dist/
+dist-ssr/
+.vite/
+
+# Vercel CLI
+.vercel/
+
+# Environment files
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Private files that must not be published
+# (LinkedIn export with personal contact details)
+download.pdf
+*.pdf
+
+# Logo concept sheets: not used by the site, and anything in public/
+# would be deployed as a public file
+public/logo.jpeg
+public/circle_logo.jpeg
