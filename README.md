@@ -11,6 +11,7 @@ The site is built around an "inspect mode" idea: the opening is a silhouette wit
 - [Lenis](https://lenis.darkroom.engineering) for smooth scrolling
 - [Fontsource](https://fontsource.org) variable fonts: Inter, Inter Tight, JetBrains Mono
 - [Simple Icons](https://simpleicons.org) for the tool logos
+- [Vercel Web Analytics](https://vercel.com/docs/analytics) for visitor and page view counts
 
 ## Features
 
@@ -70,6 +71,7 @@ If the portrait changes, the two masks have to be regenerated from it so their s
    - Build command: `npm run build`
    - Output directory: `dist`
 4. Deploy. Every push to the main branch deploys again.
+5. For visitor stats, open the project's **Analytics** tab in Vercel and enable Web Analytics. The tracking script is already added in `src/main.js` (`inject()` from `@vercel/analytics`), so data starts arriving after the next deploy.
 
 ## Credits
 

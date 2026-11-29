@@ -10,6 +10,7 @@ import { initMotion } from './motion.js';
 import { initContact } from './fx/contact.js';
 import { initDots } from './fx/dots.js';
 import { initNav } from './fx/nav.js';
+import { inject } from '@vercel/analytics';
 
 document.title = `Hanwa · ${site.name} | ${site.role}`;
 render(document.getElementById('app'), site);
@@ -18,6 +19,10 @@ initMotion();
 initNav();
 initContact();
 initDots(document.querySelector('[data-dots]'));
+
+// Vercel Web Analytics (visitors and page views). Only reports on a Vercel
+// deployment; in local development it just logs to the console.
+inject();
 
 // Footer clock in your own time zone.
 const clocks = document.querySelectorAll('[data-clock]');
