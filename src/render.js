@@ -103,7 +103,10 @@ function fill(t, s) {
     .replace(/\{email\}/g, s.email);
 }
 
-export function render(root, s) {
+// The page as an HTML string. Used in the browser by render() and at build
+// time by the prerender plugin in vite.config.js, so crawlers and link
+// previews get the full content without running JavaScript.
+export function markup(s) {
   const year = new Date().getFullYear();
   const sec = s.sections;
   const navLinks = s.nav
@@ -117,7 +120,7 @@ export function render(root, s) {
     .join('');
   const con = s.console;
 
-  root.innerHTML = `
+  return `
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="header" data-header>
@@ -355,4 +358,8 @@ export function render(root, s) {
       </div>
     </footer>
   </div>`;
+}
+
+export function render(root, s) {
+  root.innerHTML = markup(s);
 }

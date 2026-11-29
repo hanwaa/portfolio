@@ -19,6 +19,7 @@ initMotion();
 initNav();
 initContact();
 initDots(document.querySelector('[data-dots]'));
+document.documentElement.classList.add('is-ready');
 
 // Vercel Web Analytics (visitors and page views). Only reports on a Vercel
 // deployment; in local development it just logs to the console.

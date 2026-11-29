@@ -11,17 +11,28 @@
     <meta name="theme-color" content="#F5F4F0" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0B0B0C" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style>
+      /* The page HTML is prerendered for crawlers; with JavaScript on, keep it
+         hidden until main.js has set up the animations (no flash). */
+      .js:not(.is-ready) #app {
+        visibility: hidden;
+      }
+    </style>
     <script>
       // Apply a saved theme before first paint to avoid a flash.
       try {
         var t = localStorage.getItem('theme');
         if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
       } catch (e) {}
+      document.documentElement.classList.add('js');
+      // Safety net: never leave the page hidden if a script fails to load.
+      setTimeout(function () {
+        document.documentElement.classList.add('is-ready');
+      }, 4000);
     </script>
   </head>
   <body>
     <div id="app"></div>
-    <noscript><p style="padding:24px">This site needs JavaScript to display its content.</p></noscript>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

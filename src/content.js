@@ -15,6 +15,16 @@ export const site = {
   availability: 'Open to collaboration',
   portrait: '/saya.jpeg', // file lives in /public
 
+  // Search engines and link previews (used by vite.config.js at build time).
+  url: 'https://www.hanwa.my.id',
+  seo: {
+    title: 'Hanwa · Nazihan Wafi Musyafa | Software Engineer & Web Developer',
+    description:
+      'Nazihan Wafi Musyafa (hanwa): software engineer and web developer from Jakarta, building with Next.js, React and TypeScript.',
+    image: '/og.png', // 1200 × 630
+    imageAlt: 'Nazihan Wafi Musyafa (hanwa), Software Engineer & Web Developer',
+  },
+
   nav: [
     { label: 'Projects', href: '#work' },
     { label: 'Focus', href: '#services' },

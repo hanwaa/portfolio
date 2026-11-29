@@ -53,6 +53,7 @@ The markup is generated from it in [`src/render.js`](src/render.js), so most upd
 | Halftone signature | `src/fx/dots.js` |
 | Contact form | `src/fx/contact.js` |
 | Theme switch | `src/theme.js` |
+| Prerender, SEO tags, sitemap | `vite.config.js` |
 
 Images live in `public/`:
 
@@ -61,7 +62,21 @@ Images live in `public/`:
 - `silhouette.webp`: head and shoulders silhouette used in the opening
 - `work/*.webp`: project screenshots
 
+- `og.png`: 1200 × 630 link preview image
+- `favicon.svg`, `favicon-48.png`, `apple-touch-icon.png`: icons
+- `robots.txt`: points crawlers to the sitemap
+
 If the portrait changes, the two masks have to be regenerated from it so their shapes still match.
+
+## SEO
+
+`npm run build` does more than bundle the code (see `vite.config.js`):
+
+- **Prerender**: the page HTML from `src/render.js` is written into `index.html`, so search engines and link previews (WhatsApp, LinkedIn, X, Discord) see the full content without running JavaScript. In the browser, `main.js` renders the same markup again and starts the animations.
+- **Head tags**: canonical URL, Open Graph and Twitter Card tags, icons, and JSON-LD structured data (`Person` and `WebSite`).
+- **Sitemap**: `sitemap.xml` with the build date.
+
+The site URL, title, description and preview image are set in `seo` and `url` in `src/content.js`.
 
 ## Deploying on Vercel
 
