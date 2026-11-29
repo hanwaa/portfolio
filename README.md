@@ -78,4 +78,6 @@ If the portrait changes, the two masks have to be regenerated from it so their s
 
 ## License
 
-The code is free to read and learn from. The written content, photos and personal branding (name, logo, portrait) belong to Nazihan Wafi Musyafa and may not be reused.
+The code is released under the [MIT License](LICENSE).
+
+Personal content is not covered by it: the photos and images in `public/`, the written content in `src/content.js`, and the personal branding (the name "hanwa", the H+w monogram and the favicon) are © Nazihan Wafi Musyafa, all rights reserved. If you build on this code, replace them with your own.

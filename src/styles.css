@@ -2234,7 +2234,6 @@ html.theme-switching *::after {
   z-index: 2;
   width: 0;
   height: 0;
-  translate: -50% -50%;
   border: 1.5px solid var(--accent);
   border-radius: 50%;
   opacity: 0;

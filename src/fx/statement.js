@@ -133,9 +133,14 @@ export function initStatement(section) {
   const state = { r: 0 };
   const apply = () => {
     invert.style.clipPath = `circle(${state.r}px at ${geo.cx}px ${geo.cy}px)`;
+    // centred with xPercent/yPercent: GSAP keeps those relative to the ring's
+    // current size (a CSS translate: -50% was frozen at the 0px start size,
+    // which pushed the ring off the circle as it grew)
     gsap.set(ring, {
       x: geo.cx,
       y: geo.cy,
+      xPercent: -50,
+      yPercent: -50,
       width: state.r * 2,
       height: state.r * 2,
       opacity: state.r > 2 && state.r < geo.max * 0.92 ? 1 : 0,

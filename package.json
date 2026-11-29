@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "description": "Portfolio of Nazihan Wafi Musyafa (hanwa), software engineer and web developer.",
   "author": "Nazihan Wafi Musyafa",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": "^20.19.0 || >=22.12.0"
