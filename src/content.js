@@ -106,7 +106,7 @@ export const site = {
       category: 'School website · Next.js',
       year: '2026',
       summary:
-        'Official school website with database-driven content, a three-role dashboard for students and staff, and an accessibility mode that really changes the interface.',
+        'Students-made school website with database-driven content, a three-role dashboard for students and staff, and an accessibility mode that really changes the interface.',
       url: 'https://sman68-jkt.my.id',
       cta: 'Visit site',
       colors: ['#1E3A8A', '#60A5FA'],
