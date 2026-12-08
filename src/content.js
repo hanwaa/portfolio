@@ -110,23 +110,19 @@ export const site = {
       url: 'https://sman68-jkt.my.id',
       cta: 'Visit site',
       colors: ['#1E3A8A', '#60A5FA'],
-      // Routes listed in the repo README.
-      visual: {
-        type: 'tree',
-        title: 'sman68-website',
-        lines: [
-          'app/',
-          '├ tentang/profil',
-          '├ kehidupan/ekskul',
-          '├ berita/[slug]',
-          '├ ppdb',
-          '├ prestasi',
-          '├ komunitas/alumni',
-          '├ aksesibilitas',
-          '└ dashboard  · 3 roles',
-        ],
-        note: 'Next.js 16 · React 19 · PostgreSQL',
-      },
+      // Homepage, captured from a local production build of the project.
+      visual: { type: 'browser', src: '/work/sman68.webp', host: 'sman68-jkt.my.id' },
+    },
+    {
+      title: 'Kawan Sehat',
+      category: 'Health website · React',
+      year: '2026',
+      summary:
+        'An inclusive health website that adapts to its user: an age profile, from children to the elderly, changes the layout and tone, and accessibility options add large text, high contrast, text-to-speech and sign language. A team entry for the IT CAS 2026 UI/UX competition.',
+      url: 'https://kawansehat.vercel.app',
+      cta: 'Visit site',
+      colors: ['#0F766E', '#5EEAD4'],
+      visual: { type: 'browser', src: '/work/kawansehat.webp', host: 'kawansehat.vercel.app' },
     },
     {
       title: 'Jakarta Check!',
@@ -150,32 +146,15 @@ export const site = {
       visual: { type: 'kiosk', src: '/work/cleardine.webp', host: 'cleardine.vercel.app' },
     },
     {
-      title: 'Realtime Chat',
-      category: 'Web app · Firebase',
-      year: '2022',
-      summary: 'A simple real-time chat app built on Firebase.',
-      url: 'https://github.com/hanwaa/Simpel-Realtime-ChatApp-With-Firebase',
-      cta: 'View code',
-      colors: ['#EA580C', '#FDBA74'],
-      visual: {
-        type: 'terminal',
-        title: 'Simpel-Realtime-ChatApp-With-Firebase',
-        lines: ['$ git clone github.com/hanwaa/Simpel-Realtime-ChatApp-With-Firebase', '# JavaScript · HTML · Firebase', '# 2022'],
-      },
-    },
-    {
-      title: 'To-do List',
-      category: 'Web app · React',
-      year: '2022',
-      summary: 'A simple to-do list, one of my first React projects.',
-      url: 'https://github.com/hanwaa/simpel-todolist-react',
-      cta: 'View code',
-      colors: ['#7C3AED', '#C4B5FD'],
-      visual: {
-        type: 'terminal',
-        title: 'simpel-todolist-react',
-        lines: ['$ git clone github.com/hanwaa/simpel-todolist-react', '# React · JavaScript', '# 2022'],
-      },
+      title: 'LetterForYou',
+      category: 'Tribute site · React',
+      year: '2026',
+      summary:
+        'A farewell letter to TOSLA 027, the members who came before us: a photo slideshow with music, then letters that open one by one, each with its own song. Letters, photos and songs are managed from a dashboard backed by Cloudflare R2.',
+      url: 'https://sepucuksuratuntukmu.vercel.app',
+      cta: 'Visit site',
+      colors: ['#BE123C', '#FDA4AF'],
+      visual: { type: 'browser', src: '/work/letterforyou.webp', host: 'sepucuksuratuntukmu.vercel.app' },
     },
   ],
 
@@ -244,9 +223,9 @@ export const site = {
     ],
     // to: 'now' marks something still running.
     experience: [
-      { from: '2026', to: 'now', org: 'StageCue', role: 'Software engineer, theatre show control' },
       { from: '2026', to: 'now', org: 'TOSLA 68', role: 'Chairperson (leadership)' },
       { from: '2025', to: 'now', org: 'SMA Negeri 68 Jakarta', role: 'Mathematics & Computer Science, student' },
+      { from: '2026', org: 'StageCue', role: 'Software engineer, theatre show control' },
       { from: '2026', org: 'SMAN 68 Jakarta website', role: 'Full-stack developer' },
       { from: '2026', org: 'T8chnofest · SMAN 8 Jakarta', role: '1st place, UI/UX competition' },
       { from: 'ongoing', org: 'Competitions', role: 'Web development & software engineering' },
